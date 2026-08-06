@@ -1,0 +1,722 @@
+[
+ {
+  "pool": "axm1fh0hm98gkd96rx3w92ea2wm45q85eu9g3hqvx2p968ppfqv392vs8d4jqx",
+  "pair": "AXM/ATT",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "1555742637",
+  "token2": {
+   "cw20": "axm18a0pvw326fydfdat5tzyf4t8lhz0v6fyfaujpeg07fwqkygcxejs0gqae4"
+  },
+  "token2_reserve": "766033069193",
+  "lp_token": "axm1kwdranvwf6vl2grh99layugwdnph6um2x0c0l8qyvrcgsjcykuhsrm4xdv",
+  "lp_fee_percent": "8",
+  "protocol_fee_percent": "2"
+ },
+ {
+  "pool": "axm1zjd5lwhch4ndnmayqxurja4x5y5mavy9ktrk6fzsyzan4wcgawnqeh4llv",
+  "pair": "AXM/CHAPA",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "715507604905",
+  "token2": {
+   "cw20": "axm1t3f4zxve6725sf4glrnlar8uku78j0nyfl0ppzgfju9ft9phvqwqfhrfg5"
+  },
+  "token2_reserve": "61845466341051",
+  "lp_token": "axm1n8ze4phtshhlucclf2hkrxs3u29gtyv2cc9v5ld8fu7en6838caq6hfqtd",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1tzv867e4qz06rue60k4v2pk5xevj9gn3r7274qv0nprl68kvykgs6w4emy",
+  "pair": "AXM/SIMBA",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "802053691487",
+  "token2": {
+   "cw20": "axm14rse3e7rkc3qt7drmlulwlkrlzqvh7hv277zv05kyfuwl74udx5sdlw02u"
+  },
+  "token2_reserve": "79072918708926",
+  "lp_token": "axm16p5fm4qrpjpxd8f5wpt48fgyyd5c79q4n35fgvq7x2yks2lu8llqj30yul",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1qsufk856fmakeycjq5swmtd53l4drqtu4xefdfuu9h4m5ce89rhschkv0c",
+  "pair": "AXM/AXP",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "8743691576110",
+  "token2": {
+   "cw20": "axm1etxtq3v4chzn7xrah3w6ukkxy7vlc889n5ervgxz425msar6ajzskdmm0v"
+  },
+  "token2_reserve": "4752761152908",
+  "lp_token": "axm1qg5ttwx6ylpphgc3rtu5j8sgjn0d4p2dv7q6kpw8d3lf8tkr6ahsg67k82",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1n8zk28ycq7s5epdknwytvvpt8848954yfuz0vcf6l3yz73g4sd2s36s3wm",
+  "pair": "AXM/KEPY",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "1833647858196",
+  "token2": {
+   "cw20": "axm14vjqp6cq9mr90wzmqxsa5erx70h4xy5eep0jynjqmlstupngtghqspmr7q"
+  },
+  "token2_reserve": "112751029751",
+  "lp_token": "axm1hw7hhql6f25n49u9ju5vxhae3l9t9ck57xrnur24zxg0rvuky9mqvu7e6v",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1ywpctek72gsccmr8gjgaamzs8vhh7ju3sjtvwk82daafavw5u0eskv9ltk",
+  "pair": "AXM/RBP",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "839392154092",
+  "token2": {
+   "cw20": "axm1hz3svgdhmv67lsqlduu0tcnd3f75c0xr0mu48l6ywuwlz43zssjqnua5v5"
+  },
+  "token2_reserve": "33076392748",
+  "lp_token": "axm12cvr4t3rqdl5d90p3qsdq2ej8dte5k4gdsxs6uccmzq4h2307nfqkkhgg0",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1ewpe467jlfazdq7v90pa2k02xzkqzxpkua843q4sdjnlcwqdrs6s5zmgl0",
+  "pair": "AXM/ROCK",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "0",
+  "token2": {
+   "cw20": "axm1w9udhqtvuefwfmx7af9qe5jjhmrjk4p7ezxm6py08puykgen6uhq4qlmzp"
+  },
+  "token2_reserve": "0",
+  "lp_token": "axm1l0z6d7wlwpwequtenwt8pd44685jyhqys6jdnp8xa8ektn0un4zs5xnwm4",
+  "lp_fee_percent": "0.7",
+  "protocol_fee_percent": "0.13999999999999999"
+ },
+ {
+  "pool": "axm1cll3u3wuwx0qvnu9lnyu74m233y5xz8yv47jdz6ynmkxgg4gncuqdkfxlv",
+  "pair": "AXM/PAPER",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "0",
+  "token2": {
+   "cw20": "axm1l2fvuecjpakxxh6k0mhpxzeln2veqpjs7znm8mfavuwx506v0qnsh5q907"
+  },
+  "token2_reserve": "0",
+  "lp_token": "axm1x9zrl4gvf0780rcxnv9fjx2h52jg6zxpxzgq6lhhjqyrg0ue4dyqqk9a6a",
+  "lp_fee_percent": "2.5",
+  "protocol_fee_percent": "0.5"
+ },
+ {
+  "pool": "axm1g0tvy7kahkn4fcs7qdh7sqlu89jv3kya59n3208430egzhcrrzwqz6e75h",
+  "pair": "AXM/AXMB",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "211768215399",
+  "token2": {
+   "cw20": "axm156x86uprzaj04v7qwnpl8djj5jws3gn73jz08qkydmkd0c0lp6gqsa2q9k"
+  },
+  "token2_reserve": "107923132227142",
+  "lp_token": "axm17ptevgk0rr06mctweh66mq54ywq62yjllwh5sg0e0f3mr5sta0zq8jgmxh",
+  "lp_fee_percent": "2.5",
+  "protocol_fee_percent": "0.5"
+ },
+ {
+  "pool": "axm1srg729l8nc63230zg4x36yjw3y8q6e4qraykwst07vwqvmar7tgqwsmhlm",
+  "pair": "AXM/PRED",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "68398850569",
+  "token2": {
+   "cw20": "axm1fka7t9avjmx7yphqxn3lzy3880tgcc0wu23xwfwxe5e5y3lkmzfqd6dqvv"
+  },
+  "token2_reserve": "10567738572199",
+  "lp_token": "axm18dhyf7sdkjpmgu4jg6fmf4d6cyj9lez6c2cs5lvprkmyctfrtnzqxjvjev",
+  "lp_fee_percent": "3",
+  "protocol_fee_percent": "0.6"
+ },
+ {
+  "pool": "axm1e3j47h79pkqv34jdujzu2062k5cczxm9lrg9auyp9zn4axgme67s8cwvdk",
+  "pair": "AXM/MUCH",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "9652093446",
+  "token2": {
+   "cw20": "axm100pmxfny54wktum5jklg9vme7d5pe44h7va6uw4smccte6wkfauszytnhl"
+  },
+  "token2_reserve": "32225673650",
+  "lp_token": "axm1dhmd8lredr9psu4afk8j3lstdg896pme49mje6maxucuuugmmptszf2jn0",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1z6wep7u638fmyehatcyc7j7tjxl8lw4dk3jlzkq90yfxfq66vsnsmxcml6",
+  "pair": "AXM/RBS",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "76217839488",
+  "token2": {
+   "cw20": "axm18ckrreffz9jwmkw84axsvncexfqt7gpgckskk0yy0vzwm9huqkyqn8f86d"
+  },
+  "token2_reserve": "590427444831",
+  "lp_token": "axm1379zqdvfjcv3sd0w2zhkvtlc0au5yy4htad6fec92c09rpptd6lsgpm33m",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1l6j9z82fvpn0mzkztmjz0zu78kj9nuh68vdd6czs8tq00ngltnxqenlqfg",
+  "pair": "AXM/LSTB",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "179442428017",
+  "token2": {
+   "cw20": "axm1p4zr3hqq2dx72a02zewer8w9zwwv8nsx6xsyatruslqg2vmxftdshqc93d"
+  },
+  "token2_reserve": "3646177311",
+  "lp_token": "axm1lgprt38gkp4nvggjl0dm0e7k5lgd80e525f8rjg60tc6fk2xexcq72k6v2",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1qetvausf453rrtt8lg0lrwc3txkju9tpma5kxagua58u26wkrvfquhrmxg",
+  "pair": "AXM/RIP",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "19150369610870",
+  "token2": {
+   "cw20": "axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a"
+  },
+  "token2_reserve": "445980055488429",
+  "lp_token": "axm1kg02jufkxt6znuv2r96nkpdc7nxdlfeznaz7gfyj6449x6tle2ks8r2ku9",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1sm722dtmzxhf4kaz538tthk8y07y2skakmkexmr0wasn94n23c0st4kexc",
+  "pair": "AXM/ZACHEM",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "50745293937",
+  "token2": {
+   "cw20": "axm1y2s9zx3lvyhdlqx6mvaq0xe8ctl34rwuqnntjw6meerln6dz7fjshn8p3r"
+  },
+  "token2_reserve": "28530676895160",
+  "lp_token": "axm1s84uvkzuz7tlyykp587aynn8xr0m6t5r64lz6pkfyzyrhzaezhrspszeyz",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1kzhwsnndy3fp2la8vplj2wnjztw0cg5yhu3ucx2x2km790s2j95styrldq",
+  "pair": "AXM/SLUG",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "215953450948",
+  "token2": {
+   "cw20": "axm1nzvd5njkc0gqdezgzzqw00tu056rgxgwaqgq25g9ku0y5au3nwmqxqtr0l"
+  },
+  "token2_reserve": "291974297300",
+  "lp_token": "axm1lvhdnjcq05czd38hy25fzk80cn03hhxens4e2am9468rmpzc82msxkmz76",
+  "lp_fee_percent": "1.5",
+  "protocol_fee_percent": "0.3"
+ },
+ {
+  "pool": "axm17krydtdfc9xxhx0rn6yq573zxua6uct9mjqs576cqucuesrcwzmqu52kjp",
+  "pair": "AXM/GOAT",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "20089542989",
+  "token2": {
+   "cw20": "axm13xww866f545ackl0004tm94jdh5y7hht5rjnpejktyw4nqkvrxtsd3hkj8"
+  },
+  "token2_reserve": "13109167533",
+  "lp_token": "axm1phzfjt6x25u29grhesrkw4enwytynufdptk87cauvwy5aw4h5uxs3qx2th",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1yflkpv5s456h4un6a6j3zzday43z8kdk0xn0g05g6dzyxespcdhqwzvtc9",
+  "pair": "AXM/ARTR",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "11749497735",
+  "token2": {
+   "cw20": "axm1j9a5fr6rcfq2kuew5n48cc6l6j2wd2jzrw8eea0aj8qypvex02dqgnnccw"
+  },
+  "token2_reserve": "197875891578",
+  "lp_token": "axm13v589qn2n2h7aqf3uzfa2qglf2cqgxl8t4ntfs6u66rzqfy9ln6snwpx7r",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1n9v3kmj7xr4ntyatwa6sppzqtjjm85eqw96h9eyqsydngfp5qhyq23cc6z",
+  "pair": "AXM/黑龙",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "759025736",
+  "token2": {
+   "cw20": "axm1seeld9pqq0nxp3yt3wded4jf476y8vz77qmjj5zf8gwz3y59qu5sy2hph8"
+  },
+  "token2_reserve": "325327447823",
+  "lp_token": "axm1v7upjz27xjv60me4ryz3nvheld5f77yzxytvrnl46x0x9w6xnayqay65g2",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1cm60qwjptgep3s6nke033cpe73d345zqls8talh8zcn09tdfv65q306w67",
+  "pair": "AXM/PUMP",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "632346217",
+  "token2": {
+   "cw20": "axm10s0mscuc5efsumdyar3z55t480mq4dfzg4ev2u6jd570yu6mh2rsu3pw2j"
+  },
+  "token2_reserve": "394606848432",
+  "lp_token": "axm1crdahcykk3e0nyam2vhudpm2nv0qpd7eutdkhc3658wknr5u5mhqp4qlpn",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1gl638ktyaeu7d3nmgut2zqqkmtvc8qtsl298tfhfhvwvmymfgkkql6tl7r",
+  "pair": "AXM/VGG",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "409657362",
+  "token2": {
+   "cw20": "axm1nwm9pjmfgmxgc4euyfps05p9pfde8vd4sm8pavy93eu9xquz27dsenc7fz"
+  },
+  "token2_reserve": "253580772",
+  "lp_token": "axm1dzkjd4nn0fqqkua3leyaz96yfsf3aqyhu3wlxrzryzewp02j90tswn46ta",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm13dvggejlcz6nxn8kzzhr2m0e94r7adepr9crclum82uv7eyegftqr045qs",
+  "pair": "AXM/OKKO",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "218916822",
+  "token2": {
+   "cw20": "axm1fvw54y5r0l065zn20372sfdtmx0wzygjhlwqz87y3lg6epaqfcfqwk0myf"
+  },
+  "token2_reserve": "557434694",
+  "lp_token": "axm17us66wnhm9y2v8978wxr2nes6dkq9ugfy8tejfve2kcnqdwwkulshse4pj",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1hm3euhj0qkyz25yrha9mraqq8sx2dsc7n8gdhd0k3ykrmdqyh8equ0ymkv",
+  "pair": "AXM/WOLF",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "32036637083",
+  "token2": {
+   "cw20": "axm17v00rapt956mudlfxl3t6gf455t07y708z8vjkjfgar87q8c9vnsf6qeur"
+  },
+  "token2_reserve": "161914040930",
+  "lp_token": "axm1k0anackr8h5l5aefm3czs3f8n8mlqgrz53yrmumlmqxmn6xdk5uqg596l6",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1hhhyzy8u7d0ujkfr8sq3yrjlam0pr9zsgcf2t7ugnnjzfsv9s55q643ee3",
+  "pair": "AXM/BRITVA",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "98682706",
+  "token2": {
+   "cw20": "axm1lkmjka3muf3gtwf6trprnq0r370zz74unsgre4p6sqyn79g39xqqzkg2ng"
+  },
+  "token2_reserve": "1243",
+  "lp_token": "axm1hlt3ekvlfrn07p38kt3rf9kkr7dl4uf7zrlvxaj6jz5nyelr34dqga0al2",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1c6khwcyaku4rd08tg7rg33h8rx9d9g0p679hk2aw6arynj79mhyq6vp4td",
+  "pair": "AXM/WOLF",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "14717396767",
+  "token2": {
+   "cw20": "axm12k3aacdygvjuran5hz60067pgu2uuuscz3styw2zk3q4aedj0v2s6upmpl"
+  },
+  "token2_reserve": "559403131",
+  "lp_token": "axm14d9u3d2j7tfpj6tyfaft5a7szq2sc89dmtvfd8vfdhqct296qkeq9f550y",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1lq9fjtgtd50kzf30uqgae3mh0tmp54ek4gmak8d97930dhgy4rgqaxzuzz",
+  "pair": "AXM/SHRIM",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "54906130896",
+  "token2": {
+   "cw20": "axm13falgv7wf8v3pqcwhr7suvm8e8j0hu03fjmtwrh2vek2589tdazq5p0atj"
+  },
+  "token2_reserve": "41829926764",
+  "lp_token": "axm12qltyf0vmpwlfn2g2ghd26uzjtfpmxu9f4fwjvgwhrk9je0xg73qj7cf8y",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1yygzkgghw83a9skn2ufeyfhq4lkuvd79g9u4rgfjwthz8gykhevs7vw9g4",
+  "pair": "AXM/WHOO",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "16957230267",
+  "token2": {
+   "cw20": "axm1yr9tdqe6gjyd5rfwwsx2jjcp5szygzzrenpkl0g4xy8unmwv4u0skww0f9"
+  },
+  "token2_reserve": "57699093230",
+  "lp_token": "axm16v9et8644mhs4jwkkkhuvejjzzpuw3tnsw7x7l63sv4rx8ttq4csa8gqq3",
+  "lp_fee_percent": "1.5",
+  "protocol_fee_percent": "0.3"
+ },
+ {
+  "pool": "axm1x7kcezlz3dex8x6lgum7wpuaqcw4k2m2ajggrqlnavrqgsg0rzuqpq2786",
+  "pair": "AXM/TRVS",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "2977720163657",
+  "token2": {
+   "cw20": "axm1taerpmv0tzdrnls7z567khds88fwfpdaeeg7s0wkel9zjap7gnes95u3uw"
+  },
+  "token2_reserve": "273665675862",
+  "lp_token": "axm1lrgf6apkar4426v6lhegkpsw9wsazka2nxs8exl6a3fz59vhspfsff42t0",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1l0ysf54ramd9ykpwvwkmkz3aq2wew3wp4ya0js33shd8wphzjzusa8kl0m",
+  "pair": "AXM/BSC",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "377512307073",
+  "token2": {
+   "cw20": "axm1x0yksygmey9f0x5up06xj8577vj9dl0dgtvlgvguumrn6698marqaz0vlh"
+  },
+  "token2_reserve": "627194815",
+  "lp_token": "axm1063t95vs3zhxgpw7gmzsepde2p85rm973ezury84scajahfsz22s7guuwv",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm10crkytgrggv9kmvh4rr2e6lvzjf2k3se9k7esxgg8z0a0hpjmecsps88mg",
+  "pair": "AXM/SUB",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "3647495833",
+  "token2": {
+   "cw20": "axm1ktsva89ss04d0qwd6q60uc77w0ma5gkwd7ufflhhpmeam738y0eqxnp36h"
+  },
+  "token2_reserve": "629111419855",
+  "lp_token": "axm1s7zx55jcgfluz92e5d7059xg8pnpjff4m5crrzw5cvdvpmqzym9s0rj4au",
+  "lp_fee_percent": "3",
+  "protocol_fee_percent": "0.6"
+ },
+ {
+  "pool": "axm1gkkr2446fsm2ecxztdkyyyp6tj8cu7g2a59ln03rnmdf06velt7q65y55a",
+  "pair": "AXM/CLX",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "3663071524260",
+  "token2": {
+   "cw20": "axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46"
+  },
+  "token2_reserve": "270142687034",
+  "lp_token": "axm1ff0vhfvrtzusk57cdxwwrmqhc9vrqlv7m07d74f455wcs2c4e7pqe0sdrw",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1vxx9duyqfwzgf2896avp6lkfe60yd9e2467szgaxfu40w9lxdtfscrmakd",
+  "pair": "AXM/BARTR",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "27755552055",
+  "token2": {
+   "cw20": "axm1uzldhz4dvv7k7gtc7jl5ahlj84eghc52p0r6zhnjca0d20dxcfkshsd8uz"
+  },
+  "token2_reserve": "399286667995",
+  "lp_token": "axm1gwcd4sue79pnkccu4ekmgnl4aaavj2q8dkwn6nc59mrsyt0q8wequvmahd",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1zenms99e9f4rq9wjyms69s7gg0k3th7rdnlu26x3aatac3cqxc0sanl5dh",
+  "pair": "AXM/HUNT",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "21853519299907",
+  "token2": {
+   "cw20": "axm1cdup3cyz9c39c3gujmf02zkp2krr7ysxs2t6ev04kt2rw80vjf5s6l4ut7"
+  },
+  "token2_reserve": "1041242421876",
+  "lp_token": "axm1vyxe7lg0j7yd7dhky5rz7xp9hrm4xwaflmdg5fm8qv72q93nwy0skknw25",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1j669cge7uhxsl35a2q9gjkzfqqlvn3mfh7hu7qms3f850pjrznzstgeayk",
+  "pair": "AXM/RET",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "2807948268217",
+  "token2": {
+   "native": "uret"
+  },
+  "token2_reserve": "1809025388630",
+  "lp_token": "axm1r9cfw0gvjwuvnygrj89wmh7gua88rm7kad66c46fp2uvqm0q3kxqsy9p9d",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm18ak4eugr59gg06t5jugqjyx2a8vkju846tv0nyqxxtr4yflxwplqrmk7z3",
+  "pair": "AXM/GSP",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "947555251624",
+  "token2": {
+   "cw20": "axm1c2v4x4ymtgljs45gwsnw7pgl7phrjctewuagu2matd9zm7r78l2qtqwzz8"
+  },
+  "token2_reserve": "44499202924641",
+  "lp_token": "axm1rhq8fvrpvrjdeltutvsuscwnfdvzgnf3pxrfnd3423ewefp0apgshyxczp",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1xrrc0z5yvyu2zq7496l89z777mhguzzcwvtswuxe98uayf8fxausna5qjs",
+  "pair": "AXM/BYA",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "5709301613586",
+  "token2": {
+   "cw20": "axm147hy27tdyvmjn4v22eypcgajf0umqunyyxcnuumdac7uvk7avxwsafem8h"
+  },
+  "token2_reserve": "356947230792",
+  "lp_token": "axm1g0a4z3uhp6javchsw9seq3nsm7uytlwg30glpcd9fmazwa50nawsqrxxwa",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm15mf0e89uruygs9q4exhuhjx4f58eht8gjdlq0wft94jzea6gkpjss69mlj",
+  "pair": "AXM/MEOW",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "143085052077",
+  "token2": {
+   "cw20": "axm1ljzcqkng93sand3x6xvvdzg9jxrgtjtdu0zzmsjg25a8vz899xusym8r9w"
+  },
+  "token2_reserve": "9775191427",
+  "lp_token": "axm1fdmd5cfx9z4wvfsyw5gdcl9s73gzcsp5sgkzffzw8nudfe0f9tns73ck7s",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1g0hcn7eg9mxscfhgwuvdn4ku7xpw9zc3f597m3rq2qcf507nd0rsqjjtfe",
+  "pair": "AXM/HACUNA",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "1028137304926",
+  "token2": {
+   "cw20": "axm1m6jz5dw6sz4whez3a66af665p3hdpzctjd5zv8z3rnx4zww20fdqe4dr8c"
+  },
+  "token2_reserve": "534",
+  "lp_token": "axm1fems7ad8xyp6fcg5e42fhymkm3wgqkyr6qy44qy7yskkyt2ch54svjz290",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1x3gr5du7fqhl2kc54dnnepna8gpjqrpj6ut67rtu98qa6phaf8ksjmztcy",
+  "pair": "AXM/HRT",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "179829513914",
+  "token2": {
+   "cw20": "axm1mhrr4zs7qczmd06jl7gsx37we9suy6rtx4x46z9zy5lmey9x9yls4apvy0"
+  },
+  "token2_reserve": "88700596103",
+  "lp_token": "axm1ey5yveelq7n30dd9dmm74wdcetl5lgcd998m3mnw0wp4n5c2d7rqc5mdpc",
+  "lp_fee_percent": "2",
+  "protocol_fee_percent": "0.4"
+ },
+ {
+  "pool": "axm1gy4hevyszv5mggqzg44k2er8yed6dvm3k8kz8sd4u4npcl2segxstw5ge6",
+  "pair": "AXM/AUSD",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "1245422552643",
+  "token2": {
+   "cw20": "axm1y7h3zqplr0c9edj9w9rnkejfwjrxjrmetktjr9qrynaxrkchvg0q8v59lj"
+  },
+  "token2_reserve": "2193087770",
+  "lp_token": "axm1q60u7f5k6ytw38krduu2380lr5cpf0pw548fngavc5mm5sjls7zqlrpz96",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm14mpjvknphw42mtm39rqvgf4nk3aqdq0rhq294j0gh3tx0muwl4gsfayw8y",
+  "pair": "AUSD/CLX",
+  "token1": {
+   "cw20": "axm1y7h3zqplr0c9edj9w9rnkejfwjrxjrmetktjr9qrynaxrkchvg0q8v59lj"
+  },
+  "token1_reserve": "568852541",
+  "token2": {
+   "cw20": "axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46"
+  },
+  "token2_reserve": "23132332388",
+  "lp_token": "axm1rdznkaxw65ucfwuhcq2l52wsk7rexwy0cgats9m5390f3609425q2r3ln2",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1nkdql4kkane55fqnysqte9uf94vcqcsgusga4xvzk633dnlj5u9q3rf060",
+  "pair": "AXM/USDB",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "338606745501",
+  "token2": {
+   "cw20": "axm18a8yfa7hw0y5h0lfdcrddh98tzawv3yz8cqhkl4f50wqe2u4m33sssjz7s"
+  },
+  "token2_reserve": "611061543",
+  "lp_token": "axm1svw75x6ycft7uuhyx8yysgqcmg9nasnp4p9k3te727d0kmld82tqcvtyzv",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1adrpuz2m78xzguwqu9cl0a6why4h6ywcu55gms5k87nvx8tsjj0sya9ndt",
+  "pair": "AUSD/BSC",
+  "token1": {
+   "cw20": "axm1y7h3zqplr0c9edj9w9rnkejfwjrxjrmetktjr9qrynaxrkchvg0q8v59lj"
+  },
+  "token1_reserve": "47988210",
+  "token2": {
+   "cw20": "axm1x0yksygmey9f0x5up06xj8577vj9dl0dgtvlgvguumrn6698marqaz0vlh"
+  },
+  "token2_reserve": "44112671",
+  "lp_token": "axm1puhfrdag2a0hzlzh0sm4v42sp0adraqaj8sltngu4rf9mg9jfxwsvz0rtr",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1wszl58hfhk0j84lupp6gvf0qn8veehuqd7sst4tefh6guyt56vnqx5l7g9",
+  "pair": "RIP/CLX",
+  "token1": {
+   "cw20": "axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a"
+  },
+  "token1_reserve": "190536538584",
+  "token2": {
+   "cw20": "axm1hfaf96lt2y2dx2cr04svej0s0srqydhncxga5lh6zlrzw77d8qzqxday46"
+  },
+  "token2_reserve": "496182690",
+  "lp_token": "axm1kpu5lvyq9afft06zvdfjx3jnxe9ryt5qujt9zysuepe5m279m6eshpl573",
+  "lp_fee_percent": "0.1",
+  "protocol_fee_percent": "0.02"
+ },
+ {
+  "pool": "axm1gslpccn2gwsvw280xms7lp896psrjt6pkkcwyqqj9xedfjmn907qjgjf7w",
+  "pair": "HACUNA/HRT",
+  "token1": {
+   "cw20": "axm1m6jz5dw6sz4whez3a66af665p3hdpzctjd5zv8z3rnx4zww20fdqe4dr8c"
+  },
+  "token1_reserve": "102",
+  "token2": {
+   "cw20": "axm1mhrr4zs7qczmd06jl7gsx37we9suy6rtx4x46z9zy5lmey9x9yls4apvy0"
+  },
+  "token2_reserve": "97452106603",
+  "lp_token": "axm15qf4aktu6vjldgkzuprr8qdmm8aq5pgv68qczgm590j8n20q4nvqts0zjw",
+  "lp_fee_percent": "0.5",
+  "protocol_fee_percent": "0.1"
+ },
+ {
+  "pool": "axm17ryxq5xvjk8hq4097pvylta0jeld6s48a3wjq033xm757sxftmwsfvcu60",
+  "pair": "HUNT/RIP",
+  "token1": {
+   "cw20": "axm1cdup3cyz9c39c3gujmf02zkp2krr7ysxs2t6ev04kt2rw80vjf5s6l4ut7"
+  },
+  "token1_reserve": "26144658843",
+  "token2": {
+   "cw20": "axm1sj7zrll8n6rh07hgzqtjemeeane53a68fzqzsmnyntw95w4h7z6s24683a"
+  },
+  "token2_reserve": "13788290909987",
+  "lp_token": "axm1lcjqz5207evdy0xrr29fpjweyp0a4pfgs3kaq9czg24zwcad20aq2cmrsd",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1exwyecck27jw6dhhwucgtfq8qgs66da7w07mquqqg4m6wvmxsszq9avge5",
+  "pair": "AXM/BREAD",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "622281932011",
+  "token2": {
+   "cw20": "axm1hktxylnelvuph4xyhpj59g4e2r09lv7kt7y8v9j4gtcxnmu00zvqkgg449"
+  },
+  "token2_reserve": "11739677260445",
+  "lp_token": "axm1ap27ndaxfgyduse7dmunxaea65nq3wcrxhrk8ecpvx956tg7jnys5hxlyj",
+  "lp_fee_percent": "1",
+  "protocol_fee_percent": "0.2"
+ },
+ {
+  "pool": "axm1rphfplfya3gydn33jsuzztrzxewl5wcugpcu9je0usyznfuj3x8qud95mu",
+  "pair": "AXM/KRINZH",
+  "token1": {
+   "native": "uaxm"
+  },
+  "token1_reserve": "182009668638",
+  "token2": {
+   "cw20": "axm10qq2wthcrjl74vx6wuqyzzhre7hlckuyauyvsldxp95a6xcdfw5stypjvu"
+  },
+  "token2_reserve": "1380128862",
+  "lp_token": "axm19wxuckp2fpr4gj4gqaakq88u4yhvtqt5c69guaye0n0guj6sfmkssdevu2",
+  "lp_fee_percent": "0.1",
+  "protocol_fee_percent": "0.02"
+ }
+]
